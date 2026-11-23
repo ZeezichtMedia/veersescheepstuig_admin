@@ -27,3 +27,8 @@
 
 # Dotenv and similar local-only files
 *.local
+
+# Lokale geheimen (Sanity-token voor de seed-scripts)
+.env
+.env.*
+!.env.example
